@@ -1,1 +1,1 @@
-- [How to create and release a hotfix change to production](How-to-create-and-release-a-hotfix-change-to-production)
+- [How to create and release a hotfix change to production](/caportillo/documentacion/wiki/How-to-create-and-release-a-hotfix-change-to-production)
