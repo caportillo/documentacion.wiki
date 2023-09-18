@@ -1,1 +1,1 @@
-- [How to create and release a hotfix change to production](/Nuevo-Atlántida/How-to-create-and-release-a-hotfix-change-to-production)
+- [How to create and release a hotfix change to production](How-to-create-and-release-a-hotfix-change-to-production)
